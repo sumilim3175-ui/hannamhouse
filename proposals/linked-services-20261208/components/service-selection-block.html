@@ -1,0 +1,33 @@
+<section class="linked-services-field" aria-label="대관 연계 서비스">
+  <div class="linked-services-topline">
+    <h3 class="linked-services-heading">대관 연계 서비스 <span class="f-opt">선택</span></h3>
+    <a class="linked-services-catalog-link" href="#services">서비스 목록 보기</a>
+  </div>
+  <div class="linked-services-panel" id="linked-services-panel">
+    <p class="linked-services-help">필요한 서비스의 업체를 선택해 주세요. 여러 서비스를 함께 문의할 수 있습니다.</p>
+    <div class="linked-services-options" role="group" aria-label="필요한 연계 서비스">
+      <div class="f-group linked-service-option" data-partner-option="yoogeeone">
+        <label for="linked-photo">사진 촬영</label>
+        <div class="sel-w"><select id="linked-photo" name="linked_photo" data-linked-service="photo"><option value="">선택 안 함</option><option value="yoogeeone">유지원</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="janhwa">
+        <label for="linked-flower">꽃장식</label>
+        <div class="sel-w"><select id="linked-flower" name="linked_flower" data-linked-service="flower"><option value="">선택 안 함</option><option value="janhwa">잔화</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="queensantique">
+        <label for="linked-rental">가구·소품</label>
+        <div class="sel-w"><select id="linked-rental" name="linked_rental" data-linked-service="rental"><option value="">선택 안 함</option><option value="queensantique">퀸스앤틱</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="gangnamcalme">
+        <label for="linked-stay">숙박</label>
+        <div class="sel-w"><select id="linked-stay" name="linked_stay" data-linked-service="stay"><option value="">선택 안 함</option><option value="gangnamcalme">강남칼므</option></select></div>
+      </div>
+    </div>
+    <div class="f-group linked-services-notes">
+      <label for="partner_request_notes">서비스 추가 요청사항 <span class="f-opt">선택</span></label>
+      <textarea id="partner_request_notes" name="partner_request_notes" maxlength="1500" rows="6" disabled></textarea>
+    </div>
+    <p class="linked-services-note">서비스 비용은 대관료와 별도이며, 선택하신 업체의 상담을 안내드립니다.</p>
+  </div>
+  <p class="linked-services-sr-only" id="linked-services-status" role="status" aria-live="polite"></p>
+</section>

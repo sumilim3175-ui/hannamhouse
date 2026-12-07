@@ -1,0 +1,78 @@
+<section class="sec resv" id="reservation">
+  <div class="resv-inner">
+    <div class="ls-form-heading"><p class="sec-label" style="text-align:center">Reservation</p>
+    <h2 class="sec-title" style="text-align:center">예약 문의</h2>
+    <div class="divider" style="margin:16px auto 10px"></div><p class="ls-form-caption">날짜·시간·대관 목적을 남겨주시면 확인 후 안내드립니다.</p></div>
+    <form class="form" id="partner-quote-form">
+      <div class="f-row">
+        <div class="f-group"><label for="quote-name">이름 / 회사명</label><input id="quote-name" type="text" name="name" maxlength="120" placeholder="홍길동 / (주)ABC" required></div>
+        <div class="f-group"><label for="quote-contact">연락처</label><input id="quote-contact" type="tel" name="contact" maxlength="60" autocomplete="tel" placeholder="010-0000-0000" required></div>
+      </div>
+      <div class="f-group"><label for="quote-email">이메일</label><input id="quote-email" type="email" name="email" placeholder="example@email.com"></div>
+      <div class="f-group"><label for="quote-date">대관 희망 날짜</label><input id="quote-date" type="date" name="date"></div>
+      <div class="f-group"><label>대관 시간</label>
+        <div class="time-range">
+          <input type="time" name="time_start" id="time_start" step="600" aria-label="대관 시작 시간">
+          <span aria-hidden="true">~</span>
+          <input type="time" name="time_end" id="time_end" step="600" aria-label="대관 종료 시간">
+        </div>
+      </div>
+      <div class="f-row">
+        <div class="f-group"><label for="quote-purpose">대관 목적</label><div class="sel-w"><select id="quote-purpose" name="purpose" required><option value="">선택해주세요</option><optgroup label="상업 — 사진"><option>화보 · 룩북</option><option>매거진</option></optgroup><optgroup label="상업 — 영상"><option>뮤직비디오</option><option>CF · 광고</option><option>드라마 · 영상</option><option>영화</option><option>예능</option><option>유튜브 · 영상 콘텐츠</option><option>라이브커머스</option></optgroup><optgroup label="비상업 촬영"><option>개인 화보 · 프로필</option><option>학생 · 졸업 작품</option></optgroup><optgroup label="대관 · 모임"><option>팝업 · 이벤트</option><option>게더링 · 클래스</option></optgroup><option>기타</option></select></div></div>
+        <div class="f-group"><label for="quote-people">예상 인원</label><input id="quote-people" type="text" name="people" placeholder="스태프 10명 + 출연자 3명"></div>
+      </div>
+<p class="ls-time-note">준비·철수 시간을 포함해 입력해 주세요. 종료 시간이 시작보다 이르거나 같으면 다음 날로 계산됩니다. 여러 날 이용 시 추가 요청사항에 일정을 적어주세요.</p><!-- rental-estimate -->
+      <div class="est" id="est" aria-live="polite">
+        <p class="est-h">예상 대관료</p>
+        <p class="est-v" id="est-v">목적과 시간을 고르면 바로 계산돼요</p>
+        <p class="est-d" id="est-d"></p>
+        <p class="est-n">촬영 목적 · 형태 · 규모에 따라 비용은 조정될 수 있어요. 정확한 금액은 상담 후 안내드립니다. (부가세 별도)</p>
+      </div>
+      <section class="linked-services-field" aria-label="대관 연계 서비스">
+  <div class="linked-services-topline">
+    <h3 class="linked-services-heading">대관 연계 서비스 <span class="f-opt">선택</span></h3>
+    <a class="linked-services-catalog-link" href="#services">서비스 목록 보기</a>
+  </div>
+  <div class="linked-services-panel" id="linked-services-panel">
+    <p class="linked-services-help">필요한 서비스의 업체를 선택해 주세요. 여러 서비스를 함께 문의할 수 있습니다.</p>
+    <div class="linked-services-options" role="group" aria-label="필요한 연계 서비스">
+      <div class="f-group linked-service-option" data-partner-option="yoogeeone">
+        <label for="linked-photo">사진 촬영</label>
+        <div class="sel-w"><select id="linked-photo" name="linked_photo" data-linked-service="photo"><option value="">선택 안 함</option><option value="yoogeeone">유지원</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="janhwa">
+        <label for="linked-flower">꽃장식</label>
+        <div class="sel-w"><select id="linked-flower" name="linked_flower" data-linked-service="flower"><option value="">선택 안 함</option><option value="janhwa">잔화</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="queensantique">
+        <label for="linked-rental">가구·소품</label>
+        <div class="sel-w"><select id="linked-rental" name="linked_rental" data-linked-service="rental"><option value="">선택 안 함</option><option value="queensantique">퀸스앤틱</option></select></div>
+      </div>
+      <div class="f-group linked-service-option" data-partner-option="gangnamcalme">
+        <label for="linked-stay">숙박</label>
+        <div class="sel-w"><select id="linked-stay" name="linked_stay" data-linked-service="stay"><option value="">선택 안 함</option><option value="gangnamcalme">강남칼므</option></select></div>
+      </div>
+    </div>
+    <div class="f-group linked-services-notes">
+      <label for="partner_request_notes">서비스 추가 요청사항 <span class="f-opt">선택</span></label>
+      <textarea id="partner_request_notes" name="partner_request_notes" maxlength="1500" rows="6" disabled></textarea>
+    </div>
+    <p class="linked-services-note">서비스 비용은 대관료와 별도이며, 선택하신 업체의 상담을 안내드립니다.</p>
+  </div>
+  <p class="linked-services-sr-only" id="linked-services-status" role="status" aria-live="polite"></p>
+</section>
+
+<!-- /rental-estimate -->
+      <div class="f-row">
+        <div class="f-group"><label for="quote-equipment">장비 반입</label><div class="sel-w"><select id="quote-equipment" name="equipment"><option>없음</option><option>소형 (혼자 옮길 수 있는 카메라 · 삼각대 · 소품 등)</option><option>중형 (2인 이상 또는 바퀴 필요 — 조명 세트 · 악기 · 의자 등)</option><option>대형 (큰 가구류 — 소파 · 장식장 · 대형 세트 등)</option></select></div></div>
+        <div class="f-group"><label for="quote-vehicles">차량 대수</label><input id="quote-vehicles" type="text" name="vehicles" placeholder="예: 3.5톤 발전차 1대 / 승용차 1대 / 스타렉스 1대"></div>
+      </div>
+      <div class="f-group"><label for="quote-message">추가 요청사항</label><textarea id="quote-message" name="message" maxlength="2000" placeholder="세트 설치, 특이사항, 기타 문의를 자유롭게 적어주세요."></textarea></div>
+      <div class="f-check">
+        <input type="checkbox" id="prv" required>
+        <label for="prv">개인정보 수집 및 이용에 동의합니다. <a href="https://hannamhouse.com/privacy" target="_blank" rel="noopener">[개인정보 처리방침]</a></label>
+      </div>
+      <button type="submit" class="rc-btn rc-btn-p ls-preview-submit" id="sbtn" aria-describedby="preview-submit-note">제출하여 문의하기 <span aria-hidden="true">→</span></button><p class="ls-preview-notice" id="preview-submit-note">미리보기 · 작성한 내용은 실제 접수되지 않습니다.</p>
+    </form><section id="quote-preview" class="ls-preview" hidden aria-labelledby="quote-preview-title"><p class="sec-label">Hannam House · Request</p><h3 id="quote-preview-title" tabindex="-1">견적 요청서</h3><div id="quote-preview-body"></div><div class="ls-preview-actions"><a href="https://hannamhouse.com/rental" class="rc-btn rc-btn-p ls-preview-primary">대관 페이지에서 문의하기 →</a><button type="button" class="rc-btn" data-request-copy>내용 복사</button><button type="button" class="rc-btn" data-request-edit>내용 수정</button><a href="mailto:hhannam.house@gmail.com" id="request-mail" class="rc-btn">메일 앱에서 작성 ↗</a><button type="button" class="rc-btn" data-request-print>인쇄 · PDF 저장</button></div><p class="ls-preview-notice">실제 문의는 대관 페이지에서 접수해 주세요.<br>입력 내용은 자동으로 전달되지 않으며 복사해서 사용할 수 있습니다.</p><p id="request-status" role="status" class="ls-status"></p></section>
+  </div>
+</section>
