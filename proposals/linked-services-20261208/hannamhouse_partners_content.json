@@ -1,0 +1,333 @@
+{
+  "schema_version": 8,
+  "language": "ko",
+  "page": {
+    "proposed_path": "/partners",
+    "eyebrow": "Rental Services",
+    "title": "대관 연계 서비스",
+    "intro": "대관과 함께 필요한 서비스를 고르실 수 있습니다.",
+    "notice": "공간 대관료 별도",
+    "venue_inquiry_url": "https://hannamhouse.com/rental",
+    "partner_application_url": "https://hannamhouse.com/partner",
+    "benefit": "한남하우스 대관 고객 최대 15% 할인",
+    "primary_action": "가능 날짜·견적 문의하기",
+    "preview_inquiry_anchor": "#reservation",
+    "workflow": {
+      "steps": [
+        "일정·시간 문의",
+        "견적 확인·결제",
+        "예약 확정",
+        "연계 서비스 선택",
+        "협업사 연결",
+        "업체별 견적·결제"
+      ],
+      "optional_steps": [
+        4,
+        5,
+        6
+      ],
+      "optional_label": "연계 서비스 선택 시"
+    },
+    "catalog_layout": "사진·로고와 할인율 카드. 중복 조건 제거, 잔화는 소개서 이미지, 필요한 가격만 펼침.",
+    "workflow_layout": "01~06 원형 6개 한 줄. 04~06은 별도 배경으로 묶음. 작은 화면에서는 가로 스크롤.",
+    "service_cost_notice": "서비스 비용은 별도이며, 업체별로 견적·결제합니다.",
+    "discount_notice": "다른 할인·프로모션과 중복 적용되지 않습니다."
+  },
+  "partners": [
+    {
+      "id": "yoogeeone",
+      "category": "photo",
+      "service": "룩북 사진 촬영",
+      "title": "포토그래퍼 유지원",
+      "english": "YOOGEEONE",
+      "discount_percent": 10,
+      "discount_maximum": false,
+      "discount_scope": "룩북 촬영비",
+      "description": "브랜드 콘셉트에 맞는 룩북과 인물 사진을 촬영합니다.",
+      "visible_terms": [
+        "룩북 촬영비에 적용",
+        "정밀 보정·추가 인력·특수 장비 대여는 별도 · 할인 제외"
+      ],
+      "details": [],
+      "cta_label": "대관 문의하기",
+      "cta_url": "https://hannamhouse.com/rental",
+      "cta_hint": "실제 대관 페이지에서 일정과 연계 업체를 선택해 문의합니다.",
+      "links": [
+        {
+          "label": "촬영 작업 보기",
+          "href": "https://yoogeeone.kr/"
+        }
+      ],
+      "image": {
+        "src": "assets/yoogeeone-feature-web.webp",
+        "alt": "YOOGEEONE 패션 포트레이트 작업",
+        "object_position": "center 20%"
+      },
+      "cta_type": "venue_page",
+      "portfolio_link": {
+        "label": "작업 보기",
+        "href": "https://yoogeeone.kr/"
+      },
+      "detail_content": {
+        "sections": [
+          {
+            "heading": "룩북 촬영 참고 견적",
+            "price_rows": [
+              {
+                "label": "3시간",
+                "display_amount": "76만 원"
+              },
+              {
+                "label": "5시간",
+                "display_amount": "135만 원"
+              },
+              {
+                "label": "9시간",
+                "display_amount": "198만 원"
+              },
+              {
+                "label": "추가 1시간",
+                "display_amount": "31만 원"
+              }
+            ],
+            "price_note": "협업가 예시 · 부가세 별도. 최종 금액은 촬영 시간과 구성에 따라 안내합니다."
+          },
+          {
+            "heading": "포함",
+            "paragraphs": [
+              "포토그래퍼 촬영 · 기본 보유 장비 · 전체 원본 톤 보정"
+            ]
+          }
+        ]
+      },
+      "details_reviewed_on": "2026-12-07",
+      "detail_summary": "촬영 견적 보기"
+    },
+    {
+      "id": "janhwa",
+      "category": "flower",
+      "service": "꽃장식",
+      "title": "잔화",
+      "english": "JANHWA",
+      "discount_percent": 15,
+      "discount_maximum": false,
+      "discount_scope": "꽃장식 비용",
+      "description": "행사 테이블부터 공간까지, 콘셉트에 맞는 꽃을 제작하고 설치합니다.",
+      "visible_terms": [
+        "부가세 제외 꽃장식 비용에 적용",
+        "디자인·규모에 따라 개별 견적"
+      ],
+      "details": [],
+      "cta_label": "대관 문의하기",
+      "cta_url": "https://hannamhouse.com/rental",
+      "cta_hint": "실제 대관 페이지에서 일정과 연계 업체를 선택해 문의합니다.",
+      "links": [
+        {
+          "label": "꽃장식 작업 보기",
+          "href": "https://www.instagram.com/janhwarchive/"
+        }
+      ],
+      "image": {
+        "src": "assets/janhwa-feature-web.webp",
+        "alt": "잔화가 연출한 꽃과 화병 스타일링",
+        "object_position": "center 48%"
+      },
+      "cta_type": "venue_page",
+      "portfolio_link": {
+        "label": "작업 보기",
+        "href": "https://www.instagram.com/janhwarchive/"
+      },
+      "detail_content": null,
+      "details_reviewed_on": "2026-12-07",
+      "detail_summary": "소개서 보기",
+      "brochure_pages": [
+        {
+          "src": "assets/janhwa-intro.webp",
+          "thumbnail": "assets/janhwa-intro-thumb.webp",
+          "width": 1600,
+          "height": 1200,
+          "thumbnail_width": 480,
+          "thumbnail_height": 360,
+          "caption": "잔화 소개",
+          "alt": "꽃과 식물로 브랜드 촬영·행사·테이블·공간을 연출하는 잔화 소개서"
+        },
+        {
+          "src": "assets/janhwa-table-p06.webp",
+          "thumbnail": "assets/janhwa-table-p06-thumb.webp",
+          "width": 1400,
+          "height": 990,
+          "thumbnail_width": 480,
+          "thumbnail_height": 339,
+          "caption": "테이블 플라워",
+          "alt": "잔화 소개서의 테이블 플라워 스타일링 이미지"
+        },
+        {
+          "src": "assets/janhwa-space-p08.webp",
+          "thumbnail": "assets/janhwa-space-p08-thumb.webp",
+          "width": 1400,
+          "height": 990,
+          "thumbnail_width": 480,
+          "thumbnail_height": 339,
+          "caption": "공간 스타일링",
+          "alt": "잔화 소개서의 공간 및 긴 테이블 플라워 스타일링 이미지"
+        },
+        {
+          "src": "assets/janhwa-object-p12.webp",
+          "thumbnail": "assets/janhwa-object-p12-thumb.webp",
+          "width": 1400,
+          "height": 990,
+          "thumbnail_width": 480,
+          "thumbnail_height": 339,
+          "caption": "오브제 플라워",
+          "alt": "잔화 소개서의 오브제 플라워 디자인 이미지"
+        }
+      ]
+    },
+    {
+      "id": "queensantique",
+      "category": "rental",
+      "service": "가구·소품 대여",
+      "title": "퀸스앤틱",
+      "english": "QUEENS ANTIQUE",
+      "discount_percent": 15,
+      "discount_maximum": false,
+      "discount_scope": "대여료 · 부가세 제외",
+      "description": "촬영·전시·브랜드 행사에 필요한 앤틱·빈티지 가구와 소품을 대여합니다.",
+      "visible_terms": [
+        "2박 3일 요금 기준 · 하루 촬영도 동일",
+        "배송·설치·회수비 별도"
+      ],
+      "details": [],
+      "cta_label": "대관 문의하기",
+      "cta_url": "https://hannamhouse.com/rental",
+      "cta_hint": "실제 대관 페이지에서 일정과 연계 업체를 선택해 문의합니다.",
+      "links": [
+        {
+          "label": "대여 제품 보기",
+          "href": "https://queensantique-rent.com/"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/queens__antique/"
+        }
+      ],
+      "image": {
+        "src": "assets/queensantique-logo-web.webp",
+        "alt": "퀸스앤틱 제공 로고",
+        "object_position": "center"
+      },
+      "cta_type": "venue_page",
+      "portfolio_link": {
+        "label": "제품 보기",
+        "href": "https://queensantique-rent.com/"
+      },
+      "detail_content": null,
+      "details_reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "gangnamcalme",
+      "category": "stay",
+      "service": "해외 게스트 숙박",
+      "title": "강남칼므",
+      "english": "GANGNAM CALME",
+      "discount_percent": 10,
+      "discount_maximum": true,
+      "discount_scope": "숙박료",
+      "description": "해외 게스트를 위한 서래마을 독채 숙소입니다. 한남하우스와는 별도 공간입니다.",
+      "eligibility": [
+        "외국 국적·외국 여권 소지자 전용",
+        "최소 2박 · 기본 5인 / 최대 7인"
+      ],
+      "visible_terms": [],
+      "details": [],
+      "cta_label": "대관 문의하기",
+      "cta_url": "https://hannamhouse.com/rental",
+      "cta_hint": "실제 대관 페이지에서 일정과 연계 업체를 선택해 문의합니다.",
+      "links": [],
+      "image": null,
+      "cta_type": "venue_page",
+      "portfolio_link": {
+        "label": "숙소·일정 보기",
+        "href": "https://book.gangnamcalme.com/?src=hannamhouse"
+      },
+      "detail_content": {
+        "sections": [
+          {
+            "heading": "추가 요금",
+            "price_rows": [
+              {
+                "label": "추가 인원 (6·7번째)",
+                "display_amount": "1인·1박 5만 원"
+              },
+              {
+                "label": "퇴실 청소",
+                "display_amount": "숙박당 10만 원"
+              }
+            ],
+            "price_note": "숙박료 할인 제외. 최종 금액·부가세 여부는 예약 페이지에서 확인해 주세요."
+          },
+          {
+            "heading": "할인 적용",
+            "paragraphs": [
+              "할인 적용 하한은 1박 일반 25만 원·성수기 30만 원입니다. 기존 판매가가 이보다 낮으면 추가 할인 없이 그 요금이 적용됩니다."
+            ]
+          }
+        ]
+      },
+      "details_reviewed_on": "2026-12-07",
+      "detail_summary": "추가 요금·할인 조건"
+    }
+  ],
+  "footer": {
+    "primary_label": "가능 날짜·견적 문의하기",
+    "primary_href": "https://hannamhouse.com/rental",
+    "secondary_label": "010-5564-3175 문의하기",
+    "secondary_href": "tel:01055643175",
+    "show_large_phone_number": false,
+    "action_layout": "견적·전화 문의 두 버튼 가로 배치, 모바일 동일",
+    "partnership_label": "연계 서비스 협업/제휴 문의",
+    "partnership_href": "https://hannamhouse.com/partner",
+    "family_toggle": [
+      "한남하우스 오픈하우스",
+      "대관 연계 서비스"
+    ]
+  },
+  "quote_selection": {
+    "control_type": "category_dropdown",
+    "legend": "연계 서비스 선택",
+    "optional": true,
+    "multiple": true,
+    "default_option": "선택 안 함",
+    "service_options": [
+      {
+        "id": "yoogeeone",
+        "category": "사진 촬영",
+        "label": "유지원",
+        "field": "linked_photo"
+      },
+      {
+        "id": "janhwa",
+        "category": "꽃장식",
+        "label": "잔화",
+        "field": "linked_flower"
+      },
+      {
+        "id": "queensantique",
+        "category": "가구·소품",
+        "label": "퀸스앤틱",
+        "field": "linked_rental"
+      },
+      {
+        "id": "gangnamcalme",
+        "category": "숙박",
+        "label": "강남칼므",
+        "field": "linked_stay"
+      }
+    ],
+    "notes_label": "서비스 추가 요청사항",
+    "notes_rows": 6,
+    "notes_placeholder": null,
+    "submit_label": "제출하여 문의하기",
+    "selection_does_not_confirm_booking": true
+  }
+}
